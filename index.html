@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Adzanta Anandapa Rusata — Student &amp; Beginner Web Developer</title>
+    <meta name="description" content="Personal portfolio of Adzanta Anandapa Rusata, a student at IDN Boarding School exploring technology, building digital experiences, and continuously learning web development." />
+    <meta name="author" content="Adzanta Anandapa Rusata" />
+    <meta name="theme-color" content="#11120D" />
+    <meta name="color-scheme" content="dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Adzanta Anandapa Rusata — Student & Beginner Web Developer" />
+    <meta property="og:description" content="Exploring technology, building digital experiences, and continuously learning to create something meaningful." />
+    <meta property="og:image" content="./assets/profile/hero.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Adzanta Anandapa Rusata — Portfolio" />
+    <meta name="twitter:description" content="Student, technology enthusiast and beginner web developer." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2311120D'/%3E%3Crect x='3' y='3' width='58' height='58' rx='15' fill='none' stroke='%23D8CFBC' stroke-opacity='.35' stroke-width='2'/%3E%3Ctext x='32' y='41' font-family='Georgia,serif' font-style='italic' font-size='30' text-anchor='middle' fill='%23FFFBF4'%3EA%3C/text%3E%3Ccircle cx='47' cy='17' r='5' fill='%236D001A'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="image" href="./assets/profile/hero.webp" type="image/webp" />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=Inter:wght@300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Adzanta Anandapa Rusata",
+        "jobTitle": "Student",
+        "description": "Student at IDN Boarding School interested in technology and web development.",
+        "email": "mailto:adzanta.ar13@gmail.com",
+        "sameAs": [
+          "https://github.com/adzantaar",
+          "https://www.linkedin.com/in/adzanta-anandapa-rusata-99196b392/"
+        ]
+      }
+    </script>
+    <style id="boot-style">html{background:#11120D;color:#FFFBF4}body{margin:0}</style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Liquid-glass refraction map (used via backdrop-filter on Chromium) -->
+    <svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true" focusable="false">
+      <filter id="lg-refract" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.006 0.009" numOctaves="2" seed="11" result="noise" />
+        <feGaussianBlur in="noise" stdDeviation="2.5" result="map" />
+        <feDisplacementMap in="SourceGraphic" in2="map" scale="46" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+      <!-- Glass-letter bevel: clean rim + specular highlight built from the rendered glyph alpha -->
+      <filter id="glass-text" x="-5%" y="-10%" width="110%" height="120%" color-interpolation-filters="sRGB">
+        <feMorphology in="SourceAlpha" operator="erode" radius="1.4" result="inner" />
+        <feComposite in="SourceAlpha" in2="inner" operator="out" result="edge" />
+        <feFlood flood-color="#FFFBF4" flood-opacity=".62" />
+        <feComposite in2="edge" operator="in" result="rim" />
+        <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="soft" />
+        <feSpecularLighting in="soft" surfaceScale="6" specularConstant=".9" specularExponent="24" lighting-color="#FFF4EA" result="spec">
+          <feDistantLight azimuth="235" elevation="38" />
+        </feSpecularLighting>
+        <feComposite in="spec" in2="SourceAlpha" operator="in" result="specIn" />
+        <feComponentTransfer in="specIn" result="specSoft"><feFuncA type="linear" slope=".75" /></feComponentTransfer>
+        <feMorphology in="SourceAlpha" operator="erode" radius="5" result="core" />
+        <feGaussianBlur in="core" stdDeviation="4" result="coreSoft" />
+        <feComposite in="SourceAlpha" in2="coreSoft" operator="out" result="band" />
+        <feFlood flood-color="#8E1330" flood-opacity=".28" />
+        <feComposite in2="band" operator="in" result="tint" />
+        <feMerge><feMergeNode in="tint" /><feMergeNode in="specSoft" /><feMergeNode in="rim" /></feMerge>
+      </filter>
+    </svg>
+    <noscript><p style="padding:2rem;color:#FFFBF4;background:#11120D">Please enable JavaScript to view this portfolio.</p></noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
